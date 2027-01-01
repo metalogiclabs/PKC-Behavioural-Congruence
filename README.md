@@ -17,7 +17,7 @@ Write a reading as (centre, gain, test). Changing the reference subtracts the sa
 
 [Reference.lean](Reference.lean) proves `criterion` for **any** proposition-valued verdict. Every shift preserves the verdict if and only if the proposed relation is contained in behavioural equivalence. In one direction, any related pair is connected by the difference of its centres. Apply `greatest_invariant` to upgrade agreement now to agreement after every continuation. In the other direction, observe at the identity.
 
-For PKC, `now` proves present agreement by expanding `LevelKind.mem_about` and using integer arithmetic. This is the domain-specific fact the August theorem needs. `repaired` uses maximality, `issue164` extracts shift invariance and `typed` gives the result for PKC quantities with distinct reference labels. The proof never invokes PKC's completed `about_ref_free` theorem.
+For PKC, `now` proves present agreement by expanding `LevelKind.mem_about` and using integer arithmetic. This is the domain-specific fact the August theorem needs. `repaired` uses maximality, `issue164` extracts shift invariance and `typed` gives the result for PKC quantities with distinct reference labels. The proof never invokes PKC's completed `about_ref_free` theorem. Since each reading and its shift are `Same`, `now` alone already gives all-shifts invariance in one step. The proof uses the August theorem, but the result does not require it. Its contribution here is the general criterion and the interpretation of the defect as a lost future distinction.
 
 ## Why the paired experiment matters
 
@@ -26,3 +26,16 @@ For PKC, `now` proves present agreement by expanding `LevelKind.mem_about` and u
 The negative control models the old endpoint formula for the paper's example. It does not invoke the removed API. The proof concerns exact integer translations, excluding floating-point conversion and changes of scale. It supplies a retrospective derivation. Neither the original experiment nor the repair needed to import the August file.
 
 Nicolas Rouquette proposed the explicit action and observation instantiation and developed the paired experiment with Heath Sanchez. AI-assisted implementation. The MIT licence covers this demonstration. Dependencies retain their respective terms.
+
+## Clock transfer on the proof branch
+
+Nicolas Rouquette supplied the clock counterexample and proposed the ratio-scale gate.
+[Width.lean](Width.lean) derives a constraint on every integer width policy that depends
+on centre and supplied extent. The existing criterion forces widths at different origins
+to agree unless both are negative. Calibration at zero then fixes every nonnegative
+width. The argument assumes the symmetric endpoint formula and a fixed unit.
+
+[Epoch.lean](Epoch.lean) transports this result to PKC clock readings and durations.
+The target-minus-source offset is the negative of the parameter of `shift`.
+[EpochDependency.lean](EpochDependency.lean) checks the proof path inside this package.
+This branch pins the follow-up candidate while upstream review is pending.

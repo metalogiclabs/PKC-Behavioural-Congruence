@@ -20,6 +20,6 @@ jobs:
           lake build 2>&1 | tee /tmp/build.log
           if grep -E 'sorryAx|declaration uses .sorry.' /tmp/build.log; then exit 1; fi
           lake env lean Dependency.lean
-          lake env lean Width.lean | tee /tmp/width.log
-          if grep -E 'sorryAx|declaration uses .sorry.' /tmp/width.log; then exit 1; fi
+          lake env lean EpochDependency.lean
+          lake env leanchecker --fresh Epoch
           lake env leanchecker --fresh Reference

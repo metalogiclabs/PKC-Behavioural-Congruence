@@ -5,8 +5,8 @@
     {
       "name": "MinimalSufficientInterface",
       "url": "https://github.com/heathsanchez/Minimal-Sufficient-Interface.git",
-      "rev": "6f29cf9f92fea977c65db278b811688cb42ed8d8",
-      "inputRev": "6f29cf9f92fea977c65db278b811688cb42ed8d8",
+      "rev": "2bec101d0aa7a980f600e81dc20e4c1e3dd0460a",
+      "inputRev": "2bec101d0aa7a980f600e81dc20e4c1e3dd0460a",
       "scope": "",
       "type": "git",
       "inherited": false,
@@ -17,8 +17,8 @@
     {
       "name": "PropertyKindCalculus",
       "url": "https://github.com/metalogiclabs/PropertyKindCalculus.git",
-      "rev": "33b1e62fc7277d487a66d08dae9f239f161cc5d6",
-      "inputRev": "33b1e62fc7277d487a66d08dae9f239f161cc5d6",
+      "rev": "205c971f556c1aec0cc0a28ad66452191a3acd40",
+      "inputRev": "205c971f556c1aec0cc0a28ad66452191a3acd40",
       "scope": "",
       "type": "git",
       "inherited": false,
