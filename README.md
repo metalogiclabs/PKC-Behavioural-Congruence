@@ -17,7 +17,7 @@ Write a reading as (centre, gain, test). Changing the reference subtracts the sa
 
 [Reference.lean](Reference.lean) proves `criterion` for **any** proposition-valued verdict. Every shift preserves the verdict if and only if the proposed relation is contained in behavioural equivalence. In one direction, any related pair is connected by the difference of its centres. Apply `greatest_invariant` to upgrade agreement now to agreement after every continuation. In the other direction, observe at the identity.
 
-For PKC, `now` proves present agreement by expanding `LevelKind.mem_about` and using integer arithmetic. This is the domain-specific fact the August theorem needs. `repaired` uses maximality, `issue164` extracts shift invariance and `typed` gives the result for PKC quantities with distinct reference labels. The proof never invokes PKC's completed `about_ref_free` theorem.
+For PKC, `now` proves present agreement by expanding `LevelKind.mem_about` and using integer arithmetic. This is the domain-specific fact the August theorem needs. `repaired` uses maximality, `issue164` extracts shift invariance and `typed` gives the result for PKC quantities with distinct reference labels. The proof never invokes PKC's completed `about_ref_free` theorem. Since each reading and its shift are `Same`, `now` alone already gives all-shifts invariance in one step. The proof uses the August theorem, but the result does not require it. Its contribution here is the general criterion and the interpretation of the defect as a lost future distinction.
 
 ## Why the paired experiment matters
 
