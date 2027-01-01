@@ -17,8 +17,8 @@
     {
       "name": "PropertyKindCalculus",
       "url": "https://github.com/metalogiclabs/PropertyKindCalculus.git",
-      "rev": "205c971f556c1aec0cc0a28ad66452191a3acd40",
-      "inputRev": "205c971f556c1aec0cc0a28ad66452191a3acd40",
+      "rev": "95603c3c5a57db115eda1194e678d1bf2a8cebb4",
+      "inputRev": "95603c3c5a57db115eda1194e678d1bf2a8cebb4",
       "scope": "",
       "type": "git",
       "inherited": false,

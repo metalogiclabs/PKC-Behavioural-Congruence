@@ -12,7 +12,7 @@ rev = "2bec101d0aa7a980f600e81dc20e4c1e3dd0460a"
 [[require]]
 name = "PropertyKindCalculus"
 git = "https://github.com/metalogiclabs/PropertyKindCalculus.git"
-rev = "205c971f556c1aec0cc0a28ad66452191a3acd40"
+rev = "95603c3c5a57db115eda1194e678d1bf2a8cebb4"
 
 [[lean_lib]]
 name = "Width"
