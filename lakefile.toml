@@ -1,5 +1,5 @@
 name = "ReferenceCongruence"
-defaultTargets = ["Reference"]
+defaultTargets = ["Reference", "Width"]
 
 [[lean_lib]]
 name = "Reference"
@@ -11,5 +11,8 @@ rev = "6f29cf9f92fea977c65db278b811688cb42ed8d8"
 
 [[require]]
 name = "PropertyKindCalculus"
-git = "https://github.com/metalogiclabs/PropertyKindCalculus.git"
-rev = "33b1e62fc7277d487a66d08dae9f239f161cc5d6"
+git = "https://github.com/nasa-jpl/PropertyKindCalculus.git"
+rev = "b372bb4dbb279420d4bb9f5b35853e2bc5cc2acf"
+
+[[lean_lib]]
+name = "Width"

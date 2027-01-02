@@ -16,9 +16,9 @@
     },
     {
       "name": "PropertyKindCalculus",
-      "url": "https://github.com/metalogiclabs/PropertyKindCalculus.git",
-      "rev": "33b1e62fc7277d487a66d08dae9f239f161cc5d6",
-      "inputRev": "33b1e62fc7277d487a66d08dae9f239f161cc5d6",
+      "url": "https://github.com/nasa-jpl/PropertyKindCalculus.git",
+      "rev": "b372bb4dbb279420d4bb9f5b35853e2bc5cc2acf",
+      "inputRev": "b372bb4dbb279420d4bb9f5b35853e2bc5cc2acf",
       "scope": "",
       "type": "git",
       "inherited": false,

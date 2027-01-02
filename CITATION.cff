@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this proof demonstration, please cite the exact qualified commit."
+title: "When Does a Reference Change Preserve an Interval Verdict?"
+authors:
+  - family-names: Sanchez
+    given-names: Heath
+    affiliation: Metalogic Labs
+repository-code: "https://github.com/metalogiclabs/PKC-Behavioural-Congruence"
+license: MIT
